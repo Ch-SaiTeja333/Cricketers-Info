@@ -1,0 +1,26 @@
+
+.container {
+    height:90vh;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.image-top {
+    height: 200px;
+    width: 180px;
+    margin: auto;
+    border-radius: 50%;
+    background-color:hsl(210, 9%, 83%);
+}
+.all-batter-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    .each-card{
+      margin: 3px;
+      background: linear-gradient(135deg, #ade8f4, #90e0ef, #48cae4, hsl(195, 100%, 59%));
+      transition: all 0.75s ease-in;
+    }
+    .each-card:hover{
+      transform: translateY(-3px);
+    }
+}

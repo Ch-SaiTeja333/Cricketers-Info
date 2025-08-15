@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.img-top{
+    height: 200px;
+    width: 180px;
+    margin: auto;
+    border-radius: 50%;
+    background-color:hsl(210, 9%, 83%);
+}
+
+.full-bowlers-cards {
+ display: grid;
+ grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+}
+.cards-bowler {
+  background: linear-gradient(135deg, #e0f7da, #a5d6a7, hsl(123, 46%, 65%));
+  color: #000;
+  margin: 3px; 
+  transition: all 0.75s ease-in;
+}
+
+.cards-bowler:hover{
+  transform: translateY(-3px);
+}
+

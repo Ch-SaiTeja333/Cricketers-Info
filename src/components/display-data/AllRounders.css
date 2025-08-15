@@ -1,0 +1,27 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.imgg-top {
+  height: 150px;
+  width: 150px;
+  margin: auto;
+  border-radius: 50%;
+  background-color: hsl(210, 9%, 83%);
+}
+
+.full-allrounders-cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+}
+.card-all-rounders {
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0, #f48fb1);
+  color: #000;
+  transition: all 0.75s ease-in;
+  margin: 3px;
+}
+
+.card-all-rounders:hover{
+  transform: translateY(-3px);
+}
