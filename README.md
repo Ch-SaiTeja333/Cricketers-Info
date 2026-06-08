@@ -1,12 +1,148 @@
-# React + Vite
+<h1 align="center">🏏 Cricketers Info</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+A web application that provides detailed information about cricketers, including player profiles, statistics, and career highlights.
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 📖 About The Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Cricketers Info is a cricket information platform that allows users to explore details about famous cricketers, their achievements, career statistics, and records.
+
+The project demonstrates frontend development skills, responsive UI design, API integration (if applicable), and data presentation techniques.
+
+---
+
+## ✨ Features
+
+✅ Browse Cricketer Profiles
+
+✅ View Career Statistics
+
+✅ Responsive Design
+
+✅ Search Functionality
+
+✅ Clean User Interface
+
+✅ Fast and Lightweight
+
+✅ Mobile-Friendly Layout
+
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 📂 Project Structure
+
+```bash
+Cricketers-Info/
+│
+├── index.html
+├── css/
+├── js/
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+└── README.md
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+This project helped me improve:
+
+- Responsive Web Design
+- JavaScript DOM Manipulation
+- API Handling
+- Frontend Architecture
+- UI/UX Design
+- Git & GitHub Workflow
+
+
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ch-SaiTeja333/Cricketers-Info.git
+```
+
+Move into the project folder:
+
+```bash
+cd Cricketers-Info
+```
+
+Open:
+
+```bash
+index.html
+```
+
+in your browser.
+
+---
+
+## 🔮 Future Enhancements
+
+- Live Cricket Scores
+- Advanced Player Search
+- Team Information
+- Match Statistics
+- ICC Rankings
+- Player Comparison Feature
+
+---
+
+## 👨‍💻 Author
+
+### Sai Teja
+
+💻 GitHub  
+https://github.com/Ch-SaiTeja333
+
+💼 LinkedIn  
+https://www.linkedin.com/in/sai-teja-chintakrinda/
+
+---
+
+## ⭐ Support
+
+If you found this project useful:
+
+⭐ Star this repository
+
+🍴 Fork this repository
+
+📢 Share it with others
+
+---
+
+## 📜 License
+
+This project is open-source and available for educational purposes.
